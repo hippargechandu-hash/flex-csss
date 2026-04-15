@@ -105,7 +105,8 @@ i{
      height: 20px;
 
 }
-/* .item2{
-    height: 200px;
-    width: 200px;
-} */
+.head1 {
+    /* background: linear-gradient( to left,  #fc0398, rgba(255, 0, 0, 0.842)); */
+    background: linear-gradient( #ff416c, #ff4b2b,#f59342);
+}
+
